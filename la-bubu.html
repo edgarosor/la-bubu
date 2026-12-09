@@ -187,6 +187,12 @@ body.ready .hero .sub,body.ready .hero .btn{animation-play-state:running}
 .video-tour .wrap{max-width:848px}
 .video-tour h2{max-width:none;margin-bottom:24px}
 .video-tour video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#10282f;border-radius:20px}
+
+#entorno{padding-bottom:clamp(22px,3vw,34px)}
+#fotos{padding-top:clamp(22px,3vw,34px)}
+#entorno .cards{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(24px,4vw,36px)}
+@media(min-width:1050px){#entorno .cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:540px){#entorno .cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
